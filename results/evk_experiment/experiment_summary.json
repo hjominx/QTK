@@ -1,0 +1,169 @@
+{
+  "A": {
+    "file": "evk_A_1MB.bin",
+    "bytes": 1048576,
+    "bits": 8388608,
+    "bit_mean": 0.49987316131591797,
+    "byte_mean": 127.51268196105957,
+    "entropy_bits_per_byte": 7.999836840044125,
+    "byte_count_min": 3928,
+    "byte_count_max": 4242,
+    "longest_run": 24,
+    "monobit_pvalue_educational": 0.46250507899759435
+  },
+  "C": {
+    "file": "evk_C_1MB.bin",
+    "bytes": 1048576,
+    "bits": 8388608,
+    "bit_mean": 0.5001698732376099,
+    "byte_mean": 127.61082553863525,
+    "entropy_bits_per_byte": 7.999822023132,
+    "byte_count_min": 3939,
+    "byte_count_max": 4341,
+    "longest_run": 23,
+    "monobit_pvalue_educational": 0.3251101528125923
+  },
+  "B": [
+    {
+      "file": "evk_B_01.bin",
+      "bytes": 102400,
+      "bits": 819200,
+      "bit_mean": 0.500833740234375,
+      "byte_mean": 127.749482421875,
+      "entropy_bits_per_byte": 7.998123137160103,
+      "byte_count_min": 349,
+      "byte_count_max": 464,
+      "longest_run": 19,
+      "monobit_pvalue_educational": 0.13123975148549258
+    },
+    {
+      "file": "evk_B_02.bin",
+      "bytes": 102400,
+      "bits": 819200,
+      "bit_mean": 0.499404296875,
+      "byte_mean": 127.36037109375,
+      "entropy_bits_per_byte": 7.998248179040474,
+      "byte_count_min": 341,
+      "byte_count_max": 466,
+      "longest_run": 17,
+      "monobit_pvalue_educational": 0.2808830154818206
+    },
+    {
+      "file": "evk_B_03.bin",
+      "bytes": 102400,
+      "bits": 819200,
+      "bit_mean": 0.4996875,
+      "byte_mean": 127.349287109375,
+      "entropy_bits_per_byte": 7.998407660933182,
+      "byte_count_min": 353,
+      "byte_count_max": 461,
+      "longest_run": 18,
+      "monobit_pvalue_educational": 0.5716076449533316
+    },
+    {
+      "file": "evk_B_04.bin",
+      "bytes": 102400,
+      "bits": 819200,
+      "bit_mean": 0.50129150390625,
+      "byte_mean": 127.99251953125,
+      "entropy_bits_per_byte": 7.998143910986629,
+      "byte_count_min": 351,
+      "byte_count_max": 468,
+      "longest_run": 20,
+      "monobit_pvalue_educational": 0.019393899792712114
+    },
+    {
+      "file": "evk_B_05.bin",
+      "bytes": 102400,
+      "bits": 819200,
+      "bit_mean": 0.500615234375,
+      "byte_mean": 127.668720703125,
+      "entropy_bits_per_byte": 7.998255068564193,
+      "byte_count_min": 350,
+      "byte_count_max": 462,
+      "longest_run": 23,
+      "monobit_pvalue_educational": 0.2654108359551591
+    },
+    {
+      "file": "evk_B_06.bin",
+      "bytes": 102400,
+      "bits": 819200,
+      "bit_mean": 0.500140380859375,
+      "byte_mean": 128.16158203125,
+      "entropy_bits_per_byte": 7.997991665116665,
+      "byte_count_min": 343,
+      "byte_count_max": 453,
+      "longest_run": 20,
+      "monobit_pvalue_educational": 0.7994055569235933
+    },
+    {
+      "file": "evk_B_07.bin",
+      "bytes": 102400,
+      "bits": 819200,
+      "bit_mean": 0.500126953125,
+      "byte_mean": 127.6245703125,
+      "entropy_bits_per_byte": 7.998006824305805,
+      "byte_count_min": 340,
+      "byte_count_max": 454,
+      "longest_run": 18,
+      "monobit_pvalue_educational": 0.818239643911375
+    },
+    {
+      "file": "evk_B_08.bin",
+      "bytes": 102400,
+      "bits": 819200,
+      "bit_mean": 0.500164794921875,
+      "byte_mean": 127.68408203125,
+      "entropy_bits_per_byte": 7.997902959626119,
+      "byte_count_min": 348,
+      "byte_count_max": 463,
+      "longest_run": 22,
+      "monobit_pvalue_educational": 0.7654660588177705
+    },
+    {
+      "file": "evk_B_09.bin",
+      "bytes": 102400,
+      "bits": 819200,
+      "bit_mean": 0.5004052734375,
+      "byte_mean": 127.3862109375,
+      "entropy_bits_per_byte": 7.998207551645462,
+      "byte_count_min": 340,
+      "byte_count_max": 453,
+      "longest_run": 21,
+      "monobit_pvalue_educational": 0.4631783651487383
+    },
+    {
+      "file": "evk_B_10.bin",
+      "bytes": 102400,
+      "bits": 819200,
+      "bit_mean": 0.500054931640625,
+      "byte_mean": 127.5245703125,
+      "entropy_bits_per_byte": 7.997961296200716,
+      "byte_count_min": 343,
+      "byte_count_max": 473,
+      "longest_run": 21,
+      "monobit_pvalue_educational": 0.920791393030848
+    }
+  ],
+  "B_concat": {
+    "files": 10,
+    "bytes": 1024000,
+    "bits": 8192000,
+    "bit_mean": 0.5002724609375,
+    "p1_min": 0.499404296875,
+    "p1_max": 0.50129150390625,
+    "p1_std": 0.0005458970787351394,
+    "entropy_mean": 7.998124825357936
+  },
+  "C_chunks": {
+    "chunk_size_bytes": 1024,
+    "chunks": 1024,
+    "p1_mean": 0.5001698732376099,
+    "p1_std": 0.005480773305972755,
+    "p1_min": 0.482421875,
+    "p1_max": 0.5238037109375,
+    "min_chunk_index": 417,
+    "max_chunk_index": 263,
+    "theoretical_sigma": 0.005524271728019903
+  }
+}

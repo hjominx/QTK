@@ -2,11 +2,28 @@ import { addBg, addFooter, C, label, panel } from "./theme.mjs";
 
 export async function slide07(presentation, ctx) {
   const slide = presentation.slides.add();
-  addBg(slide, ctx, "시연 화면은 PASS와 REJECT를 한 장면에서 대비시킨다");
-  await ctx.addImage(slide, { path: "results/qtoken_demo/qtoken_demo_result.png", x: 118, y: 154, w: 1044, h: 452, fit: "contain", alt: "Q-Token demo result" });
-  panel(slide, ctx, 124, 618, 1030, 44, "#FFFFFFDD");
-  label(slide, ctx, "발표 멘트: 같은 QRNG challenge를 사용해 정품 모델은 S>2로 통과하고, 고전적 위조 모델은 S≤2에서 거부된다.", 152, 629, 974, 22, {
-    size: 17,
+  addBg(slide, ctx, "C 조건: 짧은 구간은 더 흔들리지만 전체 파일은 안정적이다");
+  await ctx.addImage(slide, {
+    path: "results/evk_experiment/c_chunk_series.png",
+    x: 56,
+    y: 152,
+    w: 642,
+    h: 372,
+    fit: "contain",
+    alt: "C chunk p1 time series",
+  });
+  await ctx.addImage(slide, {
+    path: "results/evk_experiment/c_chunk_histogram.png",
+    x: 646,
+    y: 152,
+    w: 588,
+    h: 372,
+    fit: "contain",
+    alt: "C chunk p1 histogram",
+  });
+  panel(slide, ctx, 144, 590, 992, 52, C.panel);
+  label(slide, ctx, "1KiB 청크 1024개의 p(1)은 평균 0.500170, 표준편차 0.005481이다. 표본이 작아질수록 자연스러운 통계 변동이 커진다는 점을 실험적으로 확인했다.", 172, 600, 936, 36, {
+    size: 16,
     color: C.ink,
     align: "center",
   });

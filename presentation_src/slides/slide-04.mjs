@@ -2,31 +2,27 @@ import { addBg, addFooter, arrow, C, label, panel, pill } from "./theme.mjs";
 
 export async function slide04(presentation, ctx) {
   const slide = presentation.slides.add();
-  addBg(slide, ctx, "인증 시퀀스: 매 라운드가 QRNG로 새로 선택된다");
-  const y = 194;
-  const lanes = [
-    ["Server / Verifier", 74, C.softAmber],
-    ["QRNG Setting", 346, C.softBlue],
-    ["Q-Token", 618, C.softGreen],
-    ["Decision", 890, C.softRed],
+  addBg(slide, ctx, "실험 데이터 흐름: 원시 bin 파일을 인증 판단까지 연결했다");
+  const boxes = [
+    [72, 204, 210, 170, "IDQ250-6M EVK", "QRNG hardware\nbinary output", C.softBlue],
+    [358, 204, 220, 170, "A/B/C bin files", "1MiB baseline\n100KiB repeats\n1KiB chunks", C.panel],
+    [654, 204, 220, 170, "QRNG analysis", "p(1), entropy\nhistogram, run", C.softGreen],
+    [950, 204, 230, 170, "Q-Token demo", "x,y challenge\nCHSH S decision", C.softAmber],
   ];
-  for (const [name, x, fill] of lanes) {
-    panel(slide, ctx, x, y, 220, 340, fill);
-    label(slide, ctx, name, x + 18, y + 18, 184, 26, { size: 18, bold: true, color: C.ink, align: "center" });
+  for (const [x, y, w, h, title, body, fill] of boxes) {
+    panel(slide, ctx, x, y, w, h, fill);
+    label(slide, ctx, title, x + 18, y + 22, w - 36, 28, { size: 19, bold: true, color: C.ink, align: "center" });
+    label(slide, ctx, body, x + 20, y + 78, w - 40, 60, { size: 16, color: C.slate, align: "center" });
   }
-  label(slide, ctx, "1\n거래 승인 요청", 104, 280, 160, 56, { size: 18, color: C.slate, align: "center" });
-  label(slide, ctx, "2\nQRNG bits → x,y", 376, 280, 160, 56, { size: 18, color: C.slate, align: "center" });
-  label(slide, ctx, "3\nresponse a,b", 648, 280, 160, 56, { size: 18, color: C.slate, align: "center" });
-  label(slide, ctx, "4\nS 계산 후 판정", 920, 280, 160, 56, { size: 18, color: C.slate, align: "center" });
-  arrow(slide, ctx, 296, 302, 48);
-  arrow(slide, ctx, 568, 302, 48);
-  arrow(slide, ctx, 840, 302, 48, C.red);
-  panel(slide, ctx, 208, 574, 864, 64, C.panel);
-  label(slide, ctx, "Decision rule: S > 2 → AUTH PASS  |  S ≤ 2 → AUTH REJECT", 238, 592, 804, 28, {
-    size: 23,
-    bold: true,
-    color: C.ink,
-    align: "center",
+  arrow(slide, ctx, 296, 284, 50);
+  arrow(slide, ctx, 590, 284, 50);
+  arrow(slide, ctx, 886, 284, 50);
+  panel(slide, ctx, 110, 462, 1060, 108, C.panel);
+  label(slide, ctx, "사용한 실제 파일", 150, 486, 180, 26, { size: 18, bold: true, color: C.blue });
+  label(slide, ctx, "evk_A_1MB.bin · evk_B_01.bin~evk_B_10.bin · evk_C_1MB.bin", 350, 486, 680, 26, { size: 18, color: C.ink, mono: true });
+  label(slide, ctx, "evk_C_1MB.bin의 앞 20,000비트를 10,000라운드의 Bell-CHSH 설정 x,y로 변환해 시연에 사용했다.", 150, 528, 950, 24, {
+    size: 18,
+    color: C.slate,
   });
   addFooter(slide, ctx, 4);
   return slide;

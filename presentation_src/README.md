@@ -9,14 +9,18 @@ the whole presentation.
 
 ## Slide Spine
 
-1. Product title and one-sentence promise.
-2. Why cloned secret-based tokens are hard to distinguish.
-3. QTK architecture from QRNG challenge to CHSH decision.
-4. Authentication sequence.
-5. QRNG evidence and quality recording.
-6. Bell-CHSH decision boundary.
-7. Live demo PASS/REJECT screen.
-8. Commercial use cases, limits, and next development steps.
+1. Product title, team members, and one-sentence promise.
+2. Authentication problem and QTK hypothesis.
+3. Actual EVK experiment plan: A/B/C/DEMO.
+4. Data flow from EVK binary files to Q-Token decision.
+5. Whole-file QRNG results from actual A and C files.
+6. B-condition repeatability across ten 100 KiB files.
+7. C-condition 1 KiB chunk fluctuation analysis.
+8. Mapping QRNG bits into Bell-CHSH settings x,y.
+9. Bell-CHSH decision statistic and genuine-model E values.
+10. Q-Token PASS/REJECT demonstration using evk_C challenge bits.
+11. Productization scenario for high-value authentication.
+12. Final result, scientific limits, and next steps.
 
 ## Scientific Claim Boundary
 
