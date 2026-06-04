@@ -1,0 +1,12 @@
+{
+  "file": "/Users/hwangjeongmin/Desktop/Univ./4-1/물실1/qrng_teamC_1MB.bin",
+  "bytes": 1048576,
+  "bits": 8388608,
+  "bit_mean": 0.5026216506958008,
+  "byte_mean": 128.15319538116455,
+  "shannon_entropy_bits_per_byte": 7.999431897327224,
+  "byte_count_min": 3779,
+  "byte_count_max": 4418,
+  "longest_run_bits": 22,
+  "monobit_pvalue_educational": 4.363482872781612e-52
+}
