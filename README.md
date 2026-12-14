@@ -17,6 +17,11 @@ Important scope note: this project does not claim to build a commercial
 device-independent quantum authentication device. The lab demo verifies the
 QRNG input pipeline and demonstrates the Bell-CHSH decision principle.
 
+## v2 Design
+
+The status review and v2 plan (verifier statistics, attack lab, QRNG v2)
+are in [`docs/QTK_v2_DESIGN.md`](docs/QTK_v2_DESIGN.md).
+
 ## Folder Layout
 
 - `scripts/analyze_qrng.py`: analyze one QRNG `.bin` file and save graphs.
