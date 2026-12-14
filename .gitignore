@@ -1,3 +1,5 @@
 outputs/
 node_modules/
 artifact-build-manifest.json
+__pycache__/
+*.pyc
